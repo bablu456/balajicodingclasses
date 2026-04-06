@@ -1,0 +1,50 @@
+/* style.css */
+/* Minimal resets and Custom CSS ported from Tailwind project */
+
+:root {
+  --color-brand-blue: #0A2540;
+  --color-brand-light-blue: #1E40AF;
+  --color-brand-accent: #3B82F6;
+  --color-brand-dark: #0f172a;
+  --color-brand-darker: #020617;
+  --color-brand-light: #f8fafc;
+  --color-brand-white: #ffffff;
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-darker);
+  color: var(--color-brand-light);
+  overflow-x: hidden;
+}
+
+/* Custom Utilities for gradients and shadows */
+.text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  background-image: linear-gradient(to right, #60a5fa, #818cf8);
+}
+
+.bg-gradient-primary {
+  background-image: linear-gradient(to right, #2563eb, #4f46e5);
+  transition: all 0.3s ease;
+}
+
+.bg-gradient-primary:hover {
+  background-image: linear-gradient(to right, #1d4ed8, #4338ca);
+}
+
+/* Mobile Menu utility (for toggling) */
+.mobile-menu {
+  display: none;
+}
+.mobile-menu.open {
+  display: block;
+}

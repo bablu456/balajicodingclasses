@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balaji Coding Classes</title>
+    <meta name="description" content="Balaji Coding Classes makes complex technology simple. We guide students from basics to advanced AI.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS v4 CDN -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans bg-[#020617] text-[#f8fafc] overflow-x-hidden">
+    <div class="bg-slate-950 min-h-screen text-slate-50 font-sans selection:bg-blue-600 selection:text-white">
+
+        <!-- =================== NAVBAR =================== -->
+        <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 bg-transparent py-5">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <div class="flex items-center justify-between">
+                    
+                    <!-- Logo -->
+                    <a href="#" class="flex items-center gap-2 group">
+                        <div class="bg-blue-600 p-2 rounded-lg group-hover:bg-blue-500 transition-colors">
+                            <i data-lucide="code-2" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold text-white tracking-tight">
+                            Balaji <span class="text-blue-400">Coding Classes</span>
+                        </span>
+                    </a>
+
+                    <!-- Desktop Nav -->
+                    <div class="hidden md:flex items-center gap-8">
+                        <ul class="flex items-center gap-6">
+                            <li><a href="#home" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Home</a></li>
+                            <li><a href="#about" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">About</a></li>
+                            <li><a href="#courses" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Courses</a></li>
+                            <li><a href="#why-us" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Why Us</a></li>
+                            <li><a href="#placement" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Placement</a></li>
+                        </ul>
+
+                    </div>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-btn" class="md:hidden text-slate-300 hover:text-white">
+                        <i id="menu-icon" data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Nav -->
+            <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-slate-900/95 backdrop-blur-xl border-t border-slate-800 shadow-xl">
+                <ul class="flex flex-col py-4 px-6 gap-4">
+                    <li><a href="#home" class="block text-base font-medium text-slate-300 hover:text-white">Home</a></li>
+                    <li><a href="#about" class="block text-base font-medium text-slate-300 hover:text-white">About</a></li>
+                    <li><a href="#courses" class="block text-base font-medium text-slate-300 hover:text-white">Courses</a></li>
+                    <li><a href="#why-us" class="block text-base font-medium text-slate-300 hover:text-white">Why Us</a></li>
+                    <li><a href="#placement" class="block text-base font-medium text-slate-300 hover:text-white">Placement</a></li>
+
+                </ul>
+            </div>
+        </nav>
+
+        <main>
+            <!-- =================== HERO =================== -->
+            <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-slate-950">
+                <!-- Background Gradients -->
+                <div class="absolute inset-0 z-0 pointer-events-none">
+                    <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-600/20 rounded-full blur-[100px]"></div>
+                    <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-indigo-600/20 rounded-full blur-[100px]"></div>
+                </div>
+
+                <div class="container mx-auto px-6 relative z-10">
+                    <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                        
+                        <!-- Text Content -->
+                        <div class="flex-1 text-center lg:text-left mt-12 lg:mt-0">
+                            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 font-medium text-sm mb-6">
+                                <span class="relative flex h-2 w-2">
+                                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                                    <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                                </span>
+                                Empowering Rural Youth
+                            </div>
+                            
+                            <h1 class="text-5xl lg:text-7xl font-extrabold text-white leading-tight mb-6 tracking-tight">
+                                Learn AI.<br>
+                                Learn Programming.<br>
+                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">
+                                    Lead the World.
+                                </span>
+                            </h1>
+                            
+                            <p class="text-lg lg:text-xl text-slate-300 mb-8 max-w-2xl mx-auto lg:mx-0">
+                                Balaji Coding Classes makes complex technology simple. We guide students from basics to advanced AI, building future-ready careers with strong placement support.
+                            </p>
+                            
+                            <div class="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
+                                <button class="w-full sm:w-auto inline-flex items-center justify-center rounded-full font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 bg-blue-600 text-white hover:bg-blue-700 shadow-md h-14 px-8 text-lg gap-2">
+                                    Explore Courses <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                                </button>
+                                <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center rounded-full font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 border border-slate-700 text-slate-300 hover:bg-slate-800 hover:text-white h-14 px-8 text-lg">
+                                    Join Now
+                                </a>
+                            </div>
+                            
+                            <!-- Trust Badges -->
+                            <div class="mt-10 flex items-center justify-center lg:justify-start gap-8 opacity-70">
+                                <div class="flex flex-col items-center lg:items-start">
+                                    <span class="text-2xl font-bold text-white">100%</span>
+                                    <span class="text-sm text-slate-400">Placement Support</span>
+                                </div>
+                                <div class="w-px h-8 bg-slate-700"></div>
+                                <div class="flex flex-col items-center lg:items-start">
+                                    <span class="text-2xl font-bold text-white">Beginner</span>
+                                    <span class="text-sm text-slate-400">Friendly Focus</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Visual Content -->
+                        <div class="flex-1 relative w-full max-w-lg lg:max-w-none hidden md:block">
+                            <div class="relative aspect-square w-full rounded-full border border-slate-800/50 flex items-center justify-center p-8 bg-slate-900/40 backdrop-blur-3xl shadow-2xl">
+                                <div class="absolute inset-0 rounded-full border border-blue-500/20 animate-[spin_10s_linear_infinite]"></div>
+                                <div class="absolute inset-4 rounded-full border border-indigo-500/20 animate-[spin_15s_linear_infinite_reverse]"></div>
+                                
+                                <div class="bg-slate-800 p-8 rounded-[2rem] shadow-2xl relative z-10 w-full h-full flex flex-col items-center justify-center border border-slate-700">
+                                    <i data-lucide="cpu" class="w-24 h-24 text-blue-400 mb-6"></i>
+                                    <h3 class="text-2xl font-bold text-white mb-2">Future Ready</h3>
+                                    <p class="text-slate-400 text-center text-sm">Master AI, Web Development, and core programming with practical learning.</p>
+                                    
+                                    <!-- Floating Elements -->
+                                    <div class="absolute -left-6 top-1/4 bg-slate-900 px-4 py-2 rounded-lg border border-slate-700 shadow-xl flex items-center gap-2">
+                                        <div class="w-2 h-2 rounded-full bg-green-500"></div>
+                                        <span class="text-xs font-medium text-slate-300">Live Classes</span>
+                                    </div>
+                                    <div class="absolute -right-6 bottom-1/4 bg-slate-900 px-4 py-2 rounded-lg border border-slate-700 shadow-xl flex items-center gap-2">
+                                        <div class="w-2 h-2 rounded-full bg-blue-500"></div>
+                                        <span class="text-xs font-medium text-slate-300">Project Building</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- =================== ABOUT =================== -->
+            <section id="about" class="py-24 bg-slate-900 border-t border-slate-800">
+                <div class="container mx-auto px-6 max-w-7xl">
+                    <div class="grid lg:grid-cols-2 gap-16 items-center">
+                        
+                        <!-- Content -->
+                        <div>
+                            <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">
+                                Our <span class="text-blue-400">Mission</span>
+                            </h2>
+                            <p class="text-slate-300 text-lg mb-6 leading-relaxed">
+                                At Balaji Coding Classes, we believe that high-quality technology education shouldn't be limited to big cities. We focus on teaching technology in a simple, accessible way, specially designed for students from rural backgrounds.
+                            </p>
+                            <p class="text-slate-300 text-lg mb-10 leading-relaxed">
+                                We take you step by step—from teaching the basics of computer fundamentals to modern Web Development and Introduction to Artificial Intelligence. Our goal is to build your confidence and guide you toward a future-proof career.
+                            </p>
+                            
+                            <div class="space-y-6">
+                                <div class="flex items-start gap-4">
+                                    <div class="bg-blue-900/30 p-3 rounded-lg border border-blue-800/50">
+                                        <i data-lucide="target" class="w-6 h-6 text-blue-400"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-xl font-semibold text-white mb-1">Simple Teaching Approach</h4>
+                                        <p class="text-slate-400">Complex topics broken down into easy-to-understand concepts in your local context.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start gap-4">
+                                    <div class="bg-blue-900/30 p-3 rounded-lg border border-blue-800/50">
+                                        <i data-lucide="heart" class="w-6 h-6 text-blue-400"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-xl font-semibold text-white mb-1">Rural Student Support</h4>
+                                        <p class="text-slate-400">We understand the unique challenges faced by rural youth and provide tailored support.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Visual Grid -->
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="space-y-4 pt-8">
+                                <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 shadow-lg">
+                                    <i data-lucide="graduation-cap" class="w-10 h-10 text-blue-400 mb-4"></i>
+                                    <h3 class="text-3xl font-bold text-white mb-1">500+</h3>
+                                    <p class="text-sm text-slate-400">Students Taught</p>
+                                </div>
+                                <div class="bg-gradient-to-br from-blue-600 to-blue-800 p-6 rounded-2xl shadow-lg">
+                                    <h3 class="text-2xl font-bold text-white mb-2">Build Future Skills</h3>
+                                    <p class="text-sm text-blue-100">Step confident into the world of AI.</p>
+                                </div>
+                            </div>
+                            <div class="space-y-4">
+                                <div class="bg-indigo-900/50 p-6 rounded-2xl border border-indigo-800 shadow-lg">
+                                    <h3 class="text-3xl font-bold text-white mb-1">100%</h3>
+                                    <p class="text-sm text-slate-400">Placement Assistance</p>
+                                </div>
+                                <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 shadow-lg">
+                                    <i data-lucide="target" class="w-10 h-10 text-blue-400 mb-4"></i>
+                                    <h3 class="text-xl font-bold text-white mb-1">Practical Learning</h3>
+                                    <p class="text-sm text-slate-400">Focus on doing, not just theory.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </section>
+
+            <!-- =================== COURSES =================== -->
+            <section id="courses" class="py-24 bg-slate-950">
+                <div class="container mx-auto px-6 max-w-7xl">
+                    <div class="text-center mb-16">
+                        <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">
+                            Future-Ready <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">Courses</span>
+                        </h2>
+                        <p class="text-slate-400 text-lg max-w-2xl mx-auto">
+                            A carefully designed learning path that takes you from zero to expert. Explore our simple, beginner-friendly curriculum.
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        
+                        <!-- Course 1 -->
+                        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:shadow-xl hover:shadow-blue-900/20 hover:-translate-y-1 transition-all group">
+                            <div class="bg-slate-800/50 w-16 h-16 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                                <i data-lucide="terminal" class="w-8 h-8 text-blue-400"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2 block">Beginner</span>
+                            <h3 class="text-xl font-bold text-white mb-3">Computer Fundamentals</h3>
+                            <p class="text-slate-400 text-sm mb-6 leading-relaxed">
+                                Perfect for pure beginners. Learn how computers work, OS basics, and typing.
+                            </p>
+                            <a href="#contact" class="inline-flex items-center text-sm font-medium text-blue-400 hover:text-blue-300 transition-colors">
+                                View Details <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+                            </a>
+                        </div>
+                        
+                        <!-- Course 2 -->
+                        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:shadow-xl hover:shadow-blue-900/20 hover:-translate-y-1 transition-all group">
+                            <div class="bg-slate-800/50 w-16 h-16 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                                <i data-lucide="code" class="w-8 h-8 text-indigo-400"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2 block">Beginner to Intermediate</span>
+                            <h3 class="text-xl font-bold text-white mb-3">Programming Basics</h3>
+                            <p class="text-slate-400 text-sm mb-6 leading-relaxed">
+                                Master logic building with C/C++ or Python. The foundation of all coding.
+                            </p>
+                            <a href="#contact" class="inline-flex items-center text-sm font-medium text-blue-400 hover:text-blue-300 transition-colors">
+                                View Details <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+                            </a>
+                        </div>
+                        
+                        <!-- Course 3 -->
+                        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:shadow-xl hover:shadow-blue-900/20 hover:-translate-y-1 transition-all group">
+                            <div class="bg-slate-800/50 w-16 h-16 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                                <i data-lucide="monitor" class="w-8 h-8 text-purple-400"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2 block">Intermediate</span>
+                            <h3 class="text-xl font-bold text-white mb-3">Web Development</h3>
+                            <p class="text-slate-400 text-sm mb-6 leading-relaxed">
+                                Build modern websites using HTML, CSS, JavaScript, and React.
+                            </p>
+                            <a href="#contact" class="inline-flex items-center text-sm font-medium text-blue-400 hover:text-blue-300 transition-colors">
+                                View Details <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+                            </a>
+                        </div>
+                        
+                        <!-- Course 4 -->
+                        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:shadow-xl hover:shadow-blue-900/20 hover:-translate-y-1 transition-all group">
+                            <div class="bg-slate-800/50 w-16 h-16 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                                <i data-lucide="brain-circuit" class="w-8 h-8 text-rose-400"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2 block">Advanced</span>
+                            <h3 class="text-xl font-bold text-white mb-3">AI Introduction</h3>
+                            <p class="text-slate-400 text-sm mb-6 leading-relaxed">
+                                Understand Artificial Intelligence, machine learning concepts, and future tech.
+                            </p>
+                            <a href="#contact" class="inline-flex items-center text-sm font-medium text-blue-400 hover:text-blue-300 transition-colors">
+                                View Details <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-16 text-center">
+                        <a href="#contact" class="inline-flex items-center justify-center rounded-full font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 bg-blue-600 text-white hover:bg-blue-700 shadow-md h-14 px-8 text-lg">
+                            Download Syllabus
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =================== WHY CHOOSE US =================== -->
+            <section id="why-us" class="py-24 bg-slate-900 border-t border-slate-800">
+                <div class="container mx-auto px-6 max-w-7xl">
+                    <div class="flex flex-col lg:flex-row gap-16 items-center">
+                        
+                        <div class="flex-1">
+                            <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">
+                                Why Students <span class="text-blue-400">Trust Us</span>
+                            </h2>
+                            <p class="text-slate-300 text-lg mb-8 leading-relaxed">
+                                We bridge the gap between rural students and global technology. Our institute is dedicated to making high-quality tech education accessible to everyone, empowering you to compete on a global level.
+                            </p>
+                            
+                            <div class="grid sm:grid-cols-2 gap-6">
+                                
+                                <div class="bg-slate-800/50 p-5 rounded-2xl border border-slate-700/50 hover:bg-slate-800 transition-colors">
+                                    <div class="bg-blue-600 w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+                                        <i data-lucide="book-open-check" class="w-6 h-6 text-white"></i>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-white mb-2">Beginner-Friendly Teaching</h4>
+                                    <p class="text-sm text-slate-400">We start from zero. You do not need any prior computer knowledge to join our classes.</p>
+                                </div>
+                                
+                                <div class="bg-slate-800/50 p-5 rounded-2xl border border-slate-700/50 hover:bg-slate-800 transition-colors">
+                                    <div class="bg-blue-600 w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+                                        <i data-lucide="layout-dashboard" class="w-6 h-6 text-white"></i>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-white mb-2">Practical Learning</h4>
+                                    <p class="text-sm text-slate-400">70% practical, 30% theory. Build real projects rather than just reading books.</p>
+                                </div>
+                                
+                                <div class="bg-slate-800/50 p-5 rounded-2xl border border-slate-700/50 hover:bg-slate-800 transition-colors">
+                                    <div class="bg-blue-600 w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+                                        <i data-lucide="mouse-pointer-click" class="w-6 h-6 text-white"></i>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-white mb-2">Simple Explanation</h4>
+                                    <p class="text-sm text-slate-400">Complex tech terms explained in simple language with local context.</p>
+                                </div>
+                                
+                                <div class="bg-slate-800/50 p-5 rounded-2xl border border-slate-700/50 hover:bg-slate-800 transition-colors">
+                                    <div class="bg-blue-600 w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+                                        <i data-lucide="globe-lock" class="w-6 h-6 text-white"></i>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-white mb-2">Future-Ready Skills</h4>
+                                    <p class="text-sm text-slate-400">Learn what the industry needs today: Web, Coding, and Artificial Intelligence.</p>
+                                </div>
+                                
+                            </div>
+                        </div>
+
+                        <div class="flex-1 relative w-full hidden lg:block">
+                            <!-- Decorative Modern Element -->
+                            <div class="bg-gradient-to-tr from-blue-600/20 to-indigo-600/20 aspect-[4/3] rounded-[2rem] border border-slate-700/50 p-8 flex items-center justify-center relative overflow-hidden backdrop-blur-sm">
+                                <div class="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 blur-[50px] rounded-full"></div>
+                                <div class="absolute bottom-0 left-0 w-64 h-64 bg-indigo-500/10 blur-[50px] rounded-full"></div>
+                                
+                                <div class="relative z-10 w-full h-full bg-slate-950/80 rounded-2xl border border-slate-800 p-6 flex flex-col justify-between shadow-2xl">
+                                    <div class="flex justify-between items-center border-b border-slate-800 pb-4">
+                                        <div class="flex gap-2">
+                                            <div class="w-3 h-3 rounded-full bg-red-500/50"></div>
+                                            <div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
+                                            <div class="w-3 h-3 rounded-full bg-green-500/50"></div>
+                                        </div>
+                                        <span class="text-xs text-slate-500 font-mono">student-dashboard.js</span>
+                                    </div>
+                                    
+                                    <div class="space-y-4 font-mono text-sm mt-4 text-slate-300">
+                                        <p><span class="text-pink-400">const</span> <span class="text-blue-400">student</span> = {</p>
+                                        <p class="pl-4">name: <span class="text-green-400">'Future Leader'</span>,</p>
+                                        <p class="pl-4">skills: [<span class="text-green-400">'React'</span>, <span class="text-green-400">'AI'</span>, <span class="text-green-400">'Logic'</span>],</p>
+                                        <p class="pl-4">status: <span class="text-green-400">'Ready for Hiring'</span>,</p>
+                                        <p>};</p>
+                                        <p class="mt-4"><span class="text-blue-400">console</span>.<span class="text-yellow-200">log</span>(student.status);</p>
+                                        <p class="text-slate-500 mt-2">// Output: Ready for Hiring</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- =================== PLACEMENT =================== -->
+            <section id="placement" class="py-24 bg-slate-950 relative overflow-hidden">
+                <!-- Background Graphic -->
+                <div class="absolute top-0 right-0 w-1/2 h-full bg-slate-900/40 rounded-l-[100px] border-l border-b border-t border-slate-800/50 hidden lg:block"></div>
+                
+                <div class="container mx-auto px-6 max-w-7xl relative z-10">
+                    <div class="text-center md:text-left mb-16 lg:mb-20">
+                        <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">
+                            Strong <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">Placement Support</span>
+                        </h2>
+                        <p class="text-slate-400 text-lg max-w-2xl mx-auto md:mx-0">
+                            Learning is only the first step. We are dedicated to helping our students launch their careers. From resume building to interview preparation, we guide you.
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        
+                        <div class="relative group">
+                            <div class="absolute inset-0 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl blur opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
+                            <div class="relative bg-slate-900 border border-slate-800 p-8 rounded-2xl h-full mt-8 md:mt-0 pt-10">
+                                <div class="absolute -top-6 left-8 bg-slate-950 p-3 rounded-2xl border border-slate-800 shadow-xl group-hover:-translate-y-2 transition-transform duration-300">
+                                    <i data-lucide="briefcase" class="w-8 h-8 text-blue-400"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mb-3">Job Guidance</h3>
+                                <p class="text-slate-400 leading-relaxed text-sm">Direction on how to apply, where to look, and understanding tech job roles.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="relative group">
+                            <div class="absolute inset-0 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl blur opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
+                            <div class="relative bg-slate-900 border border-slate-800 p-8 rounded-2xl h-full mt-8 md:mt-0 pt-10">
+                                <div class="absolute -top-6 left-8 bg-slate-950 p-3 rounded-2xl border border-slate-800 shadow-xl group-hover:-translate-y-2 transition-transform duration-300">
+                                    <i data-lucide="file-text" class="w-8 h-8 text-indigo-400"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mb-3">Resume Support</h3>
+                                <p class="text-slate-400 leading-relaxed text-sm">We help you build a professional resume that stands out to recruiters.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="relative group">
+                            <div class="absolute inset-0 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl blur opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
+                            <div class="relative bg-slate-900 border border-slate-800 p-8 rounded-2xl h-full mt-8 md:mt-0 pt-10">
+                                <div class="absolute -top-6 left-8 bg-slate-950 p-3 rounded-2xl border border-slate-800 shadow-xl group-hover:-translate-y-2 transition-transform duration-300">
+                                    <i data-lucide="users" class="w-8 h-8 text-purple-400"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mb-3">Interview Prep</h3>
+                                <p class="text-slate-400 leading-relaxed text-sm">Mock interviews and common questions to build your confidence.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="relative group">
+                            <div class="absolute inset-0 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl blur opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
+                            <div class="relative bg-slate-900 border border-slate-800 p-8 rounded-2xl h-full mt-8 md:mt-0 pt-10">
+                                <div class="absolute -top-6 left-8 bg-slate-950 p-3 rounded-2xl border border-slate-800 shadow-xl group-hover:-translate-y-2 transition-transform duration-300">
+                                    <i data-lucide="presentation" class="w-8 h-8 text-rose-400"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mb-3">Project Portfolio</h3>
+                                <p class="text-slate-400 leading-relaxed text-sm">Showcase your real-world projects built during the classes.</p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </section>
+
+            <!-- =================== TESTIMONIALS =================== -->
+            <section class="py-24 bg-slate-900 border-t border-slate-800">
+                <div class="container mx-auto px-6 max-w-7xl">
+                    <div class="text-center mb-16">
+                        <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">
+                            Student <span class="text-blue-400">Success Stories</span>
+                        </h2>
+                        <p class="text-slate-400 text-lg">
+                            Hear from our past students who took the step towards a future-ready career.
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-8">
+                        
+                        <div class="bg-slate-800 border border-slate-700 p-8 rounded-3xl relative">
+                            <i data-lucide="quote" class="w-10 h-10 text-slate-700 absolute top-6 right-6"></i>
+                            <div class="flex items-center gap-1 mb-4">
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                            </div>
+                            <p class="text-slate-300 italic mb-8 relative z-10">
+                                "Coming from a rural background, I never thought I could code. Balaji Classes made it so simple. Now I am working as a Junior Web Developer in Pune."
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold text-sm">R</div>
+                                <div>
+                                    <h4 class="text-white font-semibold">Rahul M.</h4>
+                                    <p class="text-xs text-blue-400">Web Developer</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-800 border border-slate-700 p-8 rounded-3xl relative">
+                            <i data-lucide="quote" class="w-10 h-10 text-slate-700 absolute top-6 right-6"></i>
+                            <div class="flex items-center gap-1 mb-4">
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                            </div>
+                            <p class="text-slate-300 italic mb-8 relative z-10">
+                                "The AI introduction course completely changed my perspective on technology. The teachers are incredibly supportive and explain everything in Hindi when needed."
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold text-sm">S</div>
+                                <div>
+                                    <h4 class="text-white font-semibold">Sneha P.</h4>
+                                    <p class="text-xs text-blue-400">First-Year Student</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-800 border border-slate-700 p-8 rounded-3xl relative">
+                            <i data-lucide="quote" class="w-10 h-10 text-slate-700 absolute top-6 right-6"></i>
+                            <div class="flex items-center gap-1 mb-4">
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                            </div>
+                            <p class="text-slate-300 italic mb-8 relative z-10">
+                                "The practical learning approach gave me the exact skills companies want. Their placement guidance helped me create a strong resume and clear my first interview."
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold text-sm">A</div>
+                                <div>
+                                    <h4 class="text-white font-semibold">Amit K.</h4>
+                                    <p class="text-xs text-blue-400">Software Intern</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </section>
+
+            <!-- =================== CONTACT =================== -->
+            <section id="contact" class="py-24 bg-slate-950">
+                <div class="container mx-auto px-6 max-w-7xl">
+                    
+                    <div class="text-center mb-16">
+                        <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">
+                            Take Your <span class="text-blue-400">First Step</span>
+                        </h2>
+                        <p class="text-slate-400 text-lg">
+                            Join the upcoming batch. Have questions? Reach out to us directly.
+                        </p>
+                    </div>
+
+                    <div class="grid lg:grid-cols-5 gap-12 bg-slate-900 rounded-[2.5rem] border border-slate-800 p-4 md:p-8 overflow-hidden shadow-2xl relative">
+                        <!-- Decorative blur -->
+                        <div class="absolute top-0 right-0 w-64 h-64 bg-blue-600/10 blur-[80px]"></div>
+                        
+                        <div class="lg:col-span-2 bg-gradient-to-br from-blue-700 to-indigo-900 rounded-[2rem] p-8 md:p-10 text-white flex flex-col justify-between relative z-10">
+                            <div>
+                                <h3 class="text-2xl font-bold mb-2">Contact Information</h3>
+                                <p class="text-blue-100 mb-10 text-sm">Fill up the form and our team will get back to you within 24 hours.</p>
+                                
+                                <div class="space-y-8">
+                                    <div class="flex items-start gap-4">
+                                        <i data-lucide="phone" class="w-6 h-6 text-blue-300"></i>
+                                        <div>
+                                            <p class="font-semibold">+91 98765 43210</p>
+                                            <p class="text-blue-200 text-xs">Mon - Sat (9am to 6pm)</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start gap-4">
+                                        <i data-lucide="mail" class="w-6 h-6 text-blue-300"></i>
+                                        <p class="font-semibold mt-1">admissions@balajiclasses.com</p>
+                                    </div>
+                                    
+                                    <div class="flex items-start gap-4">
+                                        <i data-lucide="map-pin" class="w-6 h-6 text-blue-300"></i>
+                                        <p class="font-semibold mt-1 max-w-[200px]">Balaji Institute of Tech, Near Main Road</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-12">
+                                <div class="flex gap-4">
+                                    <a href="#" class="w-10 h-10 rounded-full bg-blue-800 flex items-center justify-center hover:bg-blue-600 transition-colors">
+                                        <span class="sr-only">Facebook</span> f
+                                    </a>
+                                    <a href="#" class="w-10 h-10 rounded-full bg-blue-800 flex items-center justify-center hover:bg-blue-600 transition-colors">
+                                        <span class="sr-only">Twitter</span> t
+                                    </a>
+                                    <a href="#" class="w-10 h-10 rounded-full bg-blue-800 flex items-center justify-center hover:bg-blue-600 transition-colors">
+                                        <span class="sr-only">Instagram</span> ig
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="lg:col-span-3 p-4 md:p-8 relative z-10">
+                            <form class="space-y-6" onsubmit="event.preventDefault()">
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div class="space-y-2">
+                                        <label class="text-sm font-medium text-slate-300">First Name</label>
+                                        <input type="text" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all" placeholder="John">
+                                    </div>
+                                    <div class="space-y-2">
+                                        <label class="text-sm font-medium text-slate-300">Last Name</label>
+                                        <input type="text" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all" placeholder="Doe">
+                                    </div>
+                                </div>
+                                
+                                <div class="space-y-2">
+                                    <label class="text-sm font-medium text-slate-300">Phone Number</label>
+                                    <input type="tel" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all" placeholder="+91 XXXXX XXXXX">
+                                </div>
+                                
+                                <div class="space-y-2">
+                                    <label class="text-sm font-medium text-slate-300">Course Interested In</label>
+                                    <select class="w-full bg-slate-950 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all appearance-none cursor-pointer">
+                                        <option>Programming Basics</option>
+                                        <option>Web Development</option>
+                                        <option>AI Introduction</option>
+                                        <option>Computer Fundamentals</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="space-y-2">
+                                    <label class="text-sm font-medium text-slate-300">Message</label>
+                                    <textarea rows="4" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all resize-none" placeholder="Write your questions here..."></textarea>
+                                </div>
+                                
+                                <button type="submit" class="w-full md:w-auto inline-flex items-center justify-center rounded-full font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 bg-blue-600 text-white hover:bg-blue-700 shadow-md h-12 px-8 text-base">
+                                    Send Request <i data-lucide="send" class="w-4 h-4 ml-2"></i>
+                                </button>
+                            </form>
+                        </div>
+                        
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- =================== FOOTER =================== -->
+        <footer class="bg-slate-950 border-t border-slate-800 pt-20 pb-10">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-16">
+                    
+                    <div class="col-span-1 md:col-span-2 lg:col-span-1">
+                        <a href="#" class="flex items-center gap-2 mb-6 group inline-flex">
+                            <div class="bg-blue-600 p-2 rounded-lg group-hover:bg-blue-500 transition-colors">
+                                <i data-lucide="code-2" class="w-6 h-6 text-white"></i>
+                            </div>
+                            <span class="text-xl font-bold text-white tracking-tight">
+                                Balaji<span class="text-blue-400">Classes</span>
+                            </span>
+                        </a>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                            Empowering rural youth with modern technology education. Learn AI, learn programming, and build a future-ready career.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4 class="text-white font-semibold mb-6">Quick Links</h4>
+                        <ul class="space-y-3">
+                            <li><a href="#home" class="text-slate-400 hover:text-blue-400 text-sm flex items-center transition-colors"><i data-lucide="chevron-right" class="w-4 h-4 mr-1 opacity-50"></i> Home</a></li>
+                            <li><a href="#about" class="text-slate-400 hover:text-blue-400 text-sm flex items-center transition-colors"><i data-lucide="chevron-right" class="w-4 h-4 mr-1 opacity-50"></i> About Us</a></li>
+                            <li><a href="#courses" class="text-slate-400 hover:text-blue-400 text-sm flex items-center transition-colors"><i data-lucide="chevron-right" class="w-4 h-4 mr-1 opacity-50"></i> Courses</a></li>
+                            <li><a href="#placement" class="text-slate-400 hover:text-blue-400 text-sm flex items-center transition-colors"><i data-lucide="chevron-right" class="w-4 h-4 mr-1 opacity-50"></i> Placement Support</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 class="text-white font-semibold mb-6">Our Courses</h4>
+                        <ul class="space-y-3">
+                            <li><a href="#courses" class="text-slate-400 hover:text-blue-400 text-sm flex items-center transition-colors"><i data-lucide="chevron-right" class="w-4 h-4 mr-1 opacity-50"></i> Computer Fundamentals</a></li>
+                            <li><a href="#courses" class="text-slate-400 hover:text-blue-400 text-sm flex items-center transition-colors"><i data-lucide="chevron-right" class="w-4 h-4 mr-1 opacity-50"></i> Programming Basics</a></li>
+                            <li><a href="#courses" class="text-slate-400 hover:text-blue-400 text-sm flex items-center transition-colors"><i data-lucide="chevron-right" class="w-4 h-4 mr-1 opacity-50"></i> Web Development</a></li>
+                            <li><a href="#courses" class="text-slate-400 hover:text-blue-400 text-sm flex items-center transition-colors"><i data-lucide="chevron-right" class="w-4 h-4 mr-1 opacity-50"></i> AI Introduction</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 class="text-white font-semibold mb-6">Legal</h4>
+                        <ul class="space-y-3">
+                            <li><a href="#" class="text-slate-400 hover:text-white text-sm transition-colors">Privacy Policy</a></li>
+                            <li><a href="#" class="text-slate-400 hover:text-white text-sm transition-colors">Terms of Service</a></li>
+                            <li><a href="#" class="text-slate-400 hover:text-white text-sm transition-colors">Refund Policy</a></li>
+                        </ul>
+                    </div>
+                    
+                </div>
+                
+                <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                    <p class="text-slate-500 text-sm">
+                        &copy; 2026 Balaji Coding Classes. All rights reserved.
+                    </p>
+                    <div class="flex items-center gap-1 text-sm text-slate-500">
+                        Made with <span class="text-blue-500">♥</span> for rural future
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Interactive Logic Script -->
+    <script src="script.js"></script>
+</body>
+</html>
